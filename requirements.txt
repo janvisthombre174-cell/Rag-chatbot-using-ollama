@@ -1,0 +1,14 @@
+streamlit
+pandas 
+numpy
+matplotlib
+plotly
+requests
+python-dotenv
+streamlit
+langchain_community
+langchain_core
+langchain_huggingface
+langchain_text_splitters
+sentence-transformers
+faiss-cpu
